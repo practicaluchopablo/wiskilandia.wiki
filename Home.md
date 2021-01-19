@@ -6,6 +6,7 @@
 
 <p>Este juego se crea en 2008 por la empresa Kabam , la cual posteriormente venderia su juego Dragons of atlantis a Gaea Holdings y este se lanzaríapara dispositivos móviles en 2015, ya llevado por Gaea. El juego originalmente era mucho más básico, unicamente contaba con ciertas tropas muy básicas, un par de dragones y ya, estaba muy límitado tantas sus carateristicas como su jugabilidad. A día de hoy esto ha cambiado, actualmente cuenta con más de 30 tropas diferentes, 12 dragones, más de 50 generales diferentes con características únicas e infinidad de objetos para maximizar nuestro poder. Además la monotonia de la que gozaba en sus inicios se rompio mediante los torneos diarios, 3 al día, su coliseo, al estilo de una liga diaria y sus diversos eventos como AvA, Alianza vs Alianza u escaramuza, modos de batalla contra otros juagodres de diversos reinos y alianzas</p>
 
+
 <h2>Dragones</h2>
 
 <p>Tenemos diversos dragones, los cuales cada uno tiene diferentes habilidades, este por ejemplo es el dragon con el que se comienza en el juego y sera nuestro gran defensor de nuestro reino.Cada dragon tiene su propio roll con sus caracteristicas y ahbilidades únicas enfocadas a potenciar ciertas tropas concreta<p>
@@ -26,6 +27,9 @@ Hay 2 tipos de tropas, la recuperable que se consigue mediante su entrenamiento 
 
 <p>Por último hablaremos acerca del coliseo, una liga diaria la cual acaba a las 7 del reino, donde compiten los mejores jugadores del reino por quedar en la mejor posición posible, para conseguir los mejores premios posibles y una insignia que irá al lado del nombre y así poder demostrar el poderío de uno.<p>
 <hr/>
+
+<a href="https://github.com/practicaluchopablo/wiskilandia/wiki/Library">Biblioteca de imagenes</a>
+
 
 <h2>Enlaces de interes</h2>
 <div>
