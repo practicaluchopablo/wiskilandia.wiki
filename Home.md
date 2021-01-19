@@ -23,7 +23,7 @@
 Hay 2 tipos de tropas, la recuperable que se consigue mediante su entrenamiento y la tropa de élite, que se consigue mediante los torneos y eventos o bien mediante micropagos.<p>
 <hr/>
 
-<h2>Colesio</h2>
+<h2>Coliseo</h2>
 
 <p>Por último hablaremos acerca del coliseo, una liga diaria la cual acaba a las 7 del reino, donde compiten los mejores jugadores del reino por quedar en la mejor posición posible, para conseguir los mejores premios posibles y una insignia que irá al lado del nombre y así poder demostrar el poderío de uno.<p>
 <hr/>
