@@ -28,7 +28,7 @@ Hay 2 tipos de tropas, la recuperable que se consigue mediante su entrenamiento 
 <p>Por último hablaremos acerca del coliseo, una liga diaria la cual acaba a las 7 del reino, donde compiten los mejores jugadores del reino por quedar en la mejor posición posible, para conseguir los mejores premios posibles y una insignia que irá al lado del nombre y así poder demostrar el poderío de uno.<p>
 <hr/>
 
-<a href="https://github.com/practicaluchopablo/wiskilandia/wiki/Library">Biblioteca de imagenes</a>
+<a href="https://github.com/practicaluchopablo/wiskilandia/wiki/Library">Biblioteca de imagenes</a> :information_source:
 
 
 <h2>Enlaces de interes</h2>
